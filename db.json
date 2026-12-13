@@ -1,0 +1,19 @@
+{
+  "clientes": [
+    {
+      "nombre": "Martin",
+      "email": "martin@correo.com",
+      "telefono": "987654321",
+      "empresa": "Antares",
+      "id": "rQQXFRlZ1IE"
+    },
+    {
+      "nombre": "Adrian",
+      "email": "adrian@correo.com",
+      "telefono": "987654333",
+      "empresa": "Antares",
+      "id": "hWcECTuiMsw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
